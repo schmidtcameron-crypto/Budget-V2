@@ -1,0 +1,9 @@
+{
+  "name":"Smart Budget V2",
+  "short_name":"Smart Budget",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#080c18",
+  "theme_color":"#0b1020",
+  "icons":[]
+}
